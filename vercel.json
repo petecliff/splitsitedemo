@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "name": "site",
+      "rootDirectory": "site",
+      "buildCommand": "npm run build",
+      "outputDirectory": ".next"
+    },
+    {
+      "name": "help",
+      "rootDirectory": "help",
+      "buildCommand": "npm run build",
+      "outputDirectory": ".next"
+    }
+  ]
+}
