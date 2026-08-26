@@ -6,7 +6,7 @@ export default function HomePage() {
       </h1>
       <p className="text-lg text-gray-600 leading-relaxed">
         This is your dedicated help resource. Browse the navigation above to
-        find step-by-step guides and tutorials.
+        find step-by-step guides and tutorials. Or not.
       </p>
     </div>
   );
