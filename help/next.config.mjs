@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   basePath: '/',
-  assetPrefix: '/help',
+  assetPrefix: '/',
 };
 
 export default nextConfig;
